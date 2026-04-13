@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>SQL Joins Quiz | RebellionRider</title>
+     <link rel="stylesheet" href="styles.css">
+     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+     <div class="container">
+
+          <div id="landing-page" class="card active">
+               <h1>Introduction to SQL Joins</h1>
+               <p>Test your knowledge on SQL Joins and NATURAL JOIN concepts.</p>
+               <form id="start-form">
+                    <div class="input-group">
+                         <label for="fname">First Name</label>
+                         <input type="text" id="fname" required placeholder="Enter your first name">
+                    </div>
+                    <div class="input-group">
+                         <label for="email">Email</label>
+                         <input type="email" id="email" required placeholder="Enter your email">
+                    </div>
+
+                    <div style="display:none; visibility:hidden;">
+                         <label for="bot-check">Do not fill this out</label>
+                         <input type="text" id="bot-check" name="bot-check" tabindex="-1" autocomplete="off">
+                    </div>
+
+                    <button type="submit" class="btn primary-btn">Start Quiz</button>
+               </form>
+          </div>
+
+          <div id="quiz-page" class="card">
+               <div class="quiz-header">
+                    <span id="question-tracker">Question 1/8</span>
+               </div>
+               <h2 id="question-text">Question goes here</h2>
+               <div id="options-container" class="options-grid">
+               </div>
+               <div id="feedback-container" class="hidden">
+                    <p id="feedback-text"></p>
+                    <p id="explanation-text"></p>
+                    <button id="next-btn" class="btn primary-btn">Next Question</button>
+               </div>
+          </div>
+
+          <div id="result-page" class="card">
+               <h1>Quiz Complete!</h1>
+               <div class="score-card">
+                    <h2>Your Score: <span id="score-display">0/8</span></h2>
+                    <h3 id="percentage-display">0%</h3>
+               </div>
+
+               <div id="mistakes-container" class="hidden">
+                    <h3>Let's review your mistakes:</h3>
+                    <div id="mistakes-list">
+                    </div>
+               </div>
+
+               <hr>
+
+               <div class="linkedin-cta">
+                    <h2>Let’s connect on LinkedIn</h2>
+                    <p>If you found this helpful, connect with me on LinkedIn for more SQL tips and real-world insights.
+                    </p>
+                    <a href="https://www.linkedin.com/in/mannbhardwaj" target="_blank" class="btn linkedin-btn">Connect
+                         on LinkedIn</a>
+               </div>
+          </div>
+
+     </div>
+     <script src="script.js"></script>
+</body>
+
+</html>

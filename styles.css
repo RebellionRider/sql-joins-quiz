@@ -1,0 +1,291 @@
+:root {
+     --primary-color: #0056b3;
+     --primary-hover: #004494;
+     --bg-color: #f0f4f8;
+     --card-bg: #ffffff;
+     --text-main: #333333;
+     --text-muted: #666666;
+     --correct-color: #28a745;
+     --correct-bg: #e6f4ea;
+     --wrong-color: #dc3545;
+     --wrong-bg: #fce8e6;
+     --linkedin-color: #0a66c2;
+     --border-radius: 12px;
+}
+
+* {
+     box-sizing: border-box;
+     margin: 0;
+     padding: 0;
+     font-family: 'Inter', sans-serif;
+}
+
+body {
+     background-color: var(--bg-color);
+     color: var(--text-main);
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     min-height: 100vh;
+     padding: 20px;
+}
+
+.container {
+     width: 100%;
+     max-width: 600px;
+}
+
+.card {
+     background: var(--card-bg);
+     padding: 40px 30px;
+     border-radius: var(--border-radius);
+     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+     display: none;
+     animation: fadeIn 0.4s ease-in-out;
+}
+
+.card.active {
+     display: block;
+}
+
+h1 {
+     margin-bottom: 10px;
+     font-size: 24px;
+     color: var(--primary-color);
+     text-align: center;
+}
+
+p {
+     color: var(--text-muted);
+     line-height: 1.5;
+     margin-bottom: 20px;
+     text-align: center;
+}
+
+/* Forms */
+.input-group {
+     margin-bottom: 20px;
+}
+
+.input-group label {
+     display: block;
+     margin-bottom: 8px;
+     font-weight: 500;
+}
+
+.input-group input {
+     width: 100%;
+     padding: 12px;
+     border: 1px solid #ccc;
+     border-radius: 8px;
+     font-size: 16px;
+     outline: none;
+     transition: border 0.2s;
+}
+
+.input-group input:focus {
+     border-color: var(--primary-color);
+}
+
+/* Buttons */
+.btn {
+     width: 100%;
+     padding: 14px;
+     border: none;
+     border-radius: 8px;
+     font-size: 16px;
+     font-weight: 600;
+     cursor: pointer;
+     transition: background 0.2s, transform 0.1s;
+     text-align: center;
+     display: block;
+     text-decoration: none;
+}
+
+.btn:active {
+     transform: scale(0.98);
+}
+
+.primary-btn {
+     background-color: var(--primary-color);
+     color: white;
+}
+
+.primary-btn:hover {
+     background-color: var(--primary-hover);
+}
+
+/* Quiz Specific */
+.quiz-header {
+     margin-bottom: 20px;
+     font-weight: 500;
+     color: var(--text-muted);
+     border-bottom: 2px solid var(--bg-color);
+     padding-bottom: 10px;
+}
+
+#question-text {
+     font-size: 18px;
+     margin-bottom: 24px;
+     text-align: left;
+     color: var(--text-main);
+}
+
+.options-grid {
+     display: flex;
+     flex-direction: column;
+     gap: 12px;
+}
+
+.option-btn {
+     background: var(--bg-color);
+     border: 2px solid transparent;
+     padding: 14px;
+     border-radius: 8px;
+     text-align: left;
+     font-size: 15px;
+     cursor: pointer;
+     transition: all 0.2s;
+}
+
+.option-btn:hover:not(:disabled) {
+     background: #e2e8f0;
+}
+
+.option-btn:disabled {
+     cursor: not-allowed;
+     opacity: 0.7;
+}
+
+.option-btn.correct {
+     background: var(--correct-bg);
+     border-color: var(--correct-color);
+     color: var(--correct-color);
+     font-weight: 600;
+}
+
+.option-btn.wrong {
+     background: var(--wrong-bg);
+     border-color: var(--wrong-color);
+     color: var(--wrong-color);
+}
+
+/* Feedback */
+#feedback-container {
+     margin-top: 24px;
+     padding: 20px;
+     border-radius: 8px;
+}
+
+#feedback-container.correct-theme {
+     background: var(--correct-bg);
+}
+
+#feedback-container.wrong-theme {
+     background: var(--wrong-bg);
+}
+
+#feedback-text {
+     font-size: 18px;
+     font-weight: 600;
+     margin-bottom: 8px;
+     text-align: left;
+}
+
+#explanation-text {
+     font-size: 14px;
+     text-align: left;
+     color: var(--text-main);
+}
+
+.correct-text {
+     color: var(--correct-color);
+}
+
+.wrong-text {
+     color: var(--wrong-color);
+}
+
+/* Results & CTA */
+.score-card {
+     text-align: center;
+     background: var(--bg-color);
+     padding: 20px;
+     border-radius: 12px;
+     margin-bottom: 30px;
+}
+
+.score-card h2 {
+     color: var(--text-main);
+}
+
+.score-card h3 {
+     color: var(--primary-color);
+     margin-top: 10px;
+     font-size: 24px;
+}
+
+.mistake-item {
+     background: var(--wrong-bg);
+     padding: 15px;
+     border-radius: 8px;
+     margin-bottom: 15px;
+     text-align: left;
+}
+
+.mistake-item h4 {
+     font-size: 15px;
+     margin-bottom: 8px;
+}
+
+.mistake-item p {
+     text-align: left;
+     margin-bottom: 5px;
+     font-size: 14px;
+}
+
+.mistake-correct {
+     color: var(--correct-color);
+     font-weight: 600;
+}
+
+hr {
+     margin: 30px 0;
+     border: none;
+     border-top: 1px solid #ddd;
+}
+
+.linkedin-cta {
+     text-align: center;
+}
+
+.linkedin-cta h2 {
+     color: var(--linkedin-color);
+     font-size: 20px;
+}
+
+.linkedin-btn {
+     background-color: var(--linkedin-color);
+     color: white;
+     margin-top: 15px;
+}
+
+.linkedin-btn:hover {
+     background-color: #084e96;
+}
+
+.hidden {
+     display: none !important;
+}
+
+@keyframes fadeIn {
+     from {
+          opacity: 0;
+          transform: translateY(10px);
+     }
+
+     to {
+          opacity: 1;
+          transform: translateY(0);
+     }
+}
